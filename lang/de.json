@@ -1,0 +1,8 @@
+{
+    "welcome_message": "Willkommen, :name!",
+    "login_button": "Anmelden",
+    "logout_button": "Abmelden",
+    "status_pending": "Ausstehend",
+    "status_active": "Aktiv",
+    "error_generic": "Ein Fehler ist aufgetreten."
+}
